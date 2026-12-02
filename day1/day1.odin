@@ -3,7 +3,6 @@ package main
 import pq "core:container/priority_queue"
 import "core:fmt"
 import "core:os"
-import "core:slice"
 import "core:strconv"
 import "core:strings"
 import "core:time"
