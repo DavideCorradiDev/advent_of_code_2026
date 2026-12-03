@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Odin Subfolder",
+            "type": "shell",
+            "command": "mkdir -p build && odin build ${input:projectFolder} -debug -out:build/debug",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "projectFolder",
+            "type": "pickString",
+            "description": "Select the project folder to debug",
+            "options": [
+                "day1",
+                "day2",
+                "day3"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+# Build output directory
+build/
+
+# Compiled binaries and debug executables
+debug
+debug.exe
+*.exe
+*.bin
+*.out
+
+# Debug symbols (macOS, Windows, Linux)
+*.dSYM/
+*.pdb
+*.ilk
+*.obj
+*.o
+
+# OS generated files
+.DS_Store
+Thumbs.db
