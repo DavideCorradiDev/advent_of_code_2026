@@ -328,6 +328,7 @@ graph_destroy :: proc(g: Graph) {
         delete(v)
     }
     delete(g.conn)
+    delete(g.kind)
 }
 
 graph_add_edge :: proc(g: ^Graph, from: int, to: int) {
